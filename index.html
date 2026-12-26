@@ -1,101 +1,346 @@
 <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Kyomin Hwang</title>
+<meta content="Kyomin Hwang" name="author"/>
+<meta content="I am a Ph.D. student at Seoul National University. I study how learned representations behave across domains, models, and languages." name="description"/>
+<meta content="Kyomin Hwang" property="og:title"/>
+<meta content="I study how learned representations behave across domains, models, and languages." property="og:description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--blue:#001871;--gold:#a08c4d;--ink:#1b1f2a;--body:#3b4252;--muted:#596274;--band:#f3f5fb;--border:#e1e5f0;--link:#2743a5;--chip:#e8ecf8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:16px/1.65 'DM Sans',Arial,sans-serif}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+[hidden]{display:none!important}
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Kyomin Hwang</title><meta content="Kyomin Hwang" name="author"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><style>
-:root{--blue:#001871;--gold:#a08c4d;--band:#ecf0f9;--border:#e1e5f0;--muted:#596274}*{box-sizing:border-box}body{margin:0;color:#1b1f2a;font:15px/1.65 'DM Sans',Arial,sans-serif}a{color:#2743a5;text-decoration:none}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,.news:focus-visible{outline:2px solid #2743a5;outline-offset:3px}nav.top{position:sticky;top:0;z-index:5;background:var(--blue);border-bottom:2px solid var(--gold);display:flex;gap:18px;padding:12px max(18px,calc((100% - 744px)/2));overflow:auto;white-space:nowrap}nav.top a{color:white;font-size:13px}main{max-width:800px;margin:auto;padding:38px 28px 50px}h1,h2,h3{font-family:'Crimson Pro',Georgia,serif;color:var(--blue);line-height:1.2}h1{font-size:38px;margin:0 0 12px}h2{font-size:25px;margin:0 0 20px}h2:after{content:'';display:block;width:48px;height:3px;background:linear-gradient(90deg,var(--blue) 70%,var(--gold) 70%);margin-top:9px}h3{font-size:19px}section{padding:27px 0;scroll-margin-top:65px}section.band{background:var(--band);box-shadow:0 0 0 100vmax var(--band);clip-path:inset(0 -100vmax)}.hero{display:flex;gap:32px;align-items:flex-start}.hero img{width:155px;border-radius:12px;border:3px solid var(--band)}.hero p{margin:0 0 12px}.contacts{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.contacts a{background:var(--blue);color:white;padding:6px 15px;border-radius:20px;font-size:13px}.research{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.research article{border:1px solid var(--border);border-top:3px solid var(--blue);background:white;border-radius:7px;padding:14px}.research h3{margin:5px 0 8px}.research p{font-size:13px;margin:0 0 10px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}.pub{display:grid;grid-template-columns:36px 1fr;gap:10px;padding:12px 8px;border-bottom:1px solid var(--border);scroll-margin-top:70px}.pub:hover{background:#f5f7fc}.pub-id,.venue,.note{font-size:12px;color:var(--muted)}.pub-title{font-weight:600;line-height:1.4}.authors{font-size:13px;color:#4c5464}.me{color:var(--blue);font-weight:700}.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.tag,.paper{font-size:11px;border-radius:5px;padding:2px 8px;background:#e8ecf8;color:var(--blue)}.paper{background:white;border:1px solid var(--border)}.filters{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}.filters button{border:1px solid var(--border);border-radius:18px;background:white;color:var(--blue);padding:7px 12px;cursor:pointer;font:inherit;font-size:12px}.filters button[aria-pressed=true]{background:var(--blue);color:white}.year{margin:22px 0 4px}.list.news{max-height:260px;overflow-y:auto}.list{background:white;border:1px solid var(--border);border-radius:8px;overflow:hidden}.item{padding:9px 13px;border-bottom:1px solid var(--border);font-size:13px}.item:last-child{border:0}.date{display:inline-block;min-width:82px;color:var(--muted);font-size:12px}footer{font-size:12px;text-align:right;color:var(--muted);border-top:1px solid var(--border);padding-top:15px}[hidden]{display:none!important}@media(max-width:600px){main{padding:22px 18px}.hero{gap:14px}.hero img{width:95px}.research{grid-template-columns:1fr}h1{font-size:30px}.pub{grid-template-columns:28px 1fr}nav.top{gap:13px}} 
-.scope-tag{background:var(--blue);color:white}.research h3{margin-top:0}
-</style></head><body>
-<nav aria-label="Page sections" class="top"><a href="#research">Research</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#honors">Honors</a><a href="#challenges">Challenges</a><a href="#teaching">Teaching</a><a href="#reviewer">Reviewer</a></nav>
-<main>
-<header class="hero"><div><h1>Kyomin Hwang</h1><p>I am a Ph.D. student at <a href="https://en.snu.ac.kr">Seoul National University</a>, advised by Professor <a href="http://mipal.snu.ac.kr/index.php/Nojun_Kwak">Nojun Kwak</a>. I received my bachelor's degree in Computer Science from <a href="https://www.kookmin.ac.kr/user/index.do">Kookmin University</a>.</p><p>My research focuses on <strong>how learned knowledge behaves across domains, languages, and models</strong>. Knowledge rarely stays where it was learned: data distributions shift, one model serves many languages, and models are compressed or built on top of one another. In each of these transitions, I study which knowledge carries over, which is lost, and which remains even though it should have been removed. I then use these insights to transfer, preserve, or remove knowledge reliably.</p><div class="contacts"><a href="mailto:kyomin98@snu.ac.kr">Email</a><a href="https://scholar.google.com/citations?user=k4TQ414AAAAJ&amp;hl=en">Google Scholar</a><a href="https://github.com/KyominHwang/">GitHub</a></div></div><a href="https://kyominhwang.github.io/image/profile.png"><img alt="Kyomin Hwang" src="https://kyominhwang.github.io/image/profile.png"/></a></header>
+/* Top bar */
+nav.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:20px;padding:11px max(20px,calc((100% - 824px)/2));background:var(--blue);border-bottom:2px solid var(--gold);overflow-x:auto;white-space:nowrap}
+nav.top a{color:#fff;font-size:13px}
+nav.top a:focus-visible{outline-color:#fff}
+nav.top .brand{margin-right:auto;font:600 18px/1.2 'Crimson Pro',Georgia,serif}
 
-<section id="research"><h2>Research Overview</h2><p>What does a model know, and what happens to that knowledge across domains, languages, and models?</p><div class="research"><article><h3>Across Domains</h3><p><strong>Does knowledge hold when the domain shifts?</strong></p><p>Models are trained on one distribution and deployed on others. I study what carries over to unseen or changing domains, and how to help models generalize and adapt.</p></article><article><h3>Across Languages</h3><p><strong>Is knowledge tied to the language it was learned in?</strong></p><p>Multilingual models express the same knowledge in many languages. I study whether it is stored per language or shared across them, and what that means for transferring, editing, or removing it.</p></article><article><h3>Across Models</h3><p><strong>Does knowledge survive the move to another model?</strong></p><p>Knowledge constantly moves between models, through compression, distillation, or reuse. I study what is lost or distorted along the way, and how to bridge the gap between models to preserve and leverage their knowledge.</p></article></div><p class="note">So far, I have explored these questions through problems such as domain generalization, machine unlearning, and model compression. I also work on AI safety, interpretability, and interdisciplinary applications in healthcare, psychology, and advertising.</p></section>
+/* Layout */
+main{max-width:880px;margin:auto;padding:44px 28px 56px}
+h1,h2,h3{margin:0;font-family:'Crimson Pro',Georgia,serif;color:var(--blue);line-height:1.2}
+h1{font-size:42px}
+h2{margin-bottom:18px;font-size:27px}
+h2::after{content:'';display:block;width:48px;height:3px;margin-top:9px;background:linear-gradient(90deg,var(--blue) 70%,var(--gold) 70%)}
+section{padding:34px 0;scroll-margin-top:60px}
+section.band{background:var(--band);box-shadow:0 0 0 100vmax var(--band);clip-path:inset(0 -100vmax)}
+footer{padding-top:15px;border-top:1px solid var(--border);font-size:12px;text-align:right;color:var(--muted)}
 
-<section class="band" id="news"><h2>Recent News</h2><div class="list news" tabindex="0" role="region" aria-label="Recent news">
-<div class="item"><span class="date">06 / 2026</span>Best Paper Award at ICORIA 2026</div>
-<div class="item"><span class="date">06 / 2026</span>First-author paper accepted at ECCV 2026</div>
-<div class="item"><span class="date">05 / 2026</span>First-author paper accepted at CLPsych @ ACL 2026 (Oral)</div>
-<div class="item"><span class="date">05 / 2026</span>Gold Reviewer (Top 25%) at ICML 2026</div>
-<div class="item"><span class="date">05 / 2026</span>Paper accepted at ICORIA 2026</div>
-<div class="item"><span class="date">04 / 2026</span>Paper accepted at ICML 2026</div>
-<div class="item"><span class="date">04 / 2026</span>First-author paper accepted at ACL 2026 Main Track</div>
-<div class="item"><span class="date">03 / 2026</span>First-author paper accepted at Clinical NLP @ LREC 2026</div>
-<div class="item"><span class="date">01 / 2026</span>Paper accepted at ICA 2026</div>
-<div class="item"><span class="date">08 / 2025</span>Paper accepted at IEEE Access</div>
-<div class="item"><span class="date">02 / 2025</span>First-author paper accepted at CVPR 2025</div>
-<div class="item"><span class="date">09 / 2024</span>Paper accepted at NeurIPS 2024</div>
-<div class="item"><span class="date">06 / 2024</span>Research scientist internship at Naver Cloud (Document Understanding)</div>
-<div class="item"><span class="date">03 / 2024</span>First-author paper accepted at ReGenAI @ CVPR 2024</div>
-<div class="item"><span class="date">01 / 2024</span>First-author paper accepted at Engineering Applications of Artificial Intelligence</div>
-<div class="item"><span class="date">12 / 2022</span>Participation Award at SW University AI Contest (IITP), team leader</div>
-<div class="item"><span class="date">11 / 2021</span>Grand &amp; Special Prize at HAICON 2021 (NIS, NSR), team leader</div>
-<div class="item"><span class="date">11 / 2020</span>First-author paper accepted at ICOIN 2021</div>
-</div></section>
+/* Hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 168px;grid-template-areas:"id photo" "pitch photo";column-gap:36px;padding-bottom:14px}
+.hero .id{grid-area:id}
+.hero .pitch{grid-area:pitch}
+.hero .photo{grid-area:photo;align-self:start}
+.hero img{display:block;width:100%;border-radius:12px;border:3px solid var(--band)}
+.role{margin:10px 0 0;color:var(--body)}
+.thesis{margin:22px 0 10px;font:400 24px/1.35 'Crimson Pro',Georgia,serif;color:var(--ink)}
+.thesis strong{font-weight:600;color:var(--blue)}
+.lead{margin:0;max-width:62ch;color:var(--body)}
+.contacts{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.contacts a{padding:7px 16px;border-radius:20px;background:var(--blue);color:#fff;font-size:13px;font-weight:500}
+.venues{margin:16px 0 0;font-size:13px;color:var(--muted)}
+.venues b{font-weight:600;color:var(--blue)}
 
-<section id="publications"><h2>Publications</h2><p class="note">* Equal contribution · C = Conference · W = Workshop · J = Journal · P = Preprint</p><div aria-label="Filter publications" class="filters" role="group"><button aria-pressed="true" data-filter="all" type="button">All</button><button aria-pressed="false" data-filter="domain" type="button">Generalization &amp; Adaptation</button><button aria-pressed="false" data-filter="unlearning" type="button">Machine Unlearning</button><button aria-pressed="false" data-filter="compression" type="button">Model Compression</button><button aria-pressed="false" data-filter="safety" type="button">AI Safety</button><button aria-pressed="false" data-filter="interpretability" type="button">Interpretability</button><button aria-pressed="false" data-filter="aix" type="button">AI + X</button><button aria-pressed="false" data-filter="other" type="button">Others</button></div><div id="pubs">
+/* Research */
+.question{margin:0 0 8px;font:400 23px/1.35 'Crimson Pro',Georgia,serif;color:var(--ink)}
+.idea{margin:0 0 24px;max-width:72ch;color:var(--body)}
+.setting{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px 32px;padding:22px 0;border-top:1px solid var(--border)}
+.eyebrow{grid-column:1/-1;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+.setting h3{font-size:21px;font-weight:600;line-height:1.3}
+.answer{margin:0 0 8px;font-weight:500;color:var(--ink)}
+.setting ul{margin:0;padding-left:18px;color:var(--body)}
+.setting li{margin-bottom:6px;font-size:15px}
+.ref{display:inline-block;padding:3px 7px;border-radius:5px;background:var(--chip);color:var(--blue);font-size:11px;font-weight:600;line-height:1.3;white-space:nowrap}
+.ref:hover{background:var(--blue);color:#fff;text-decoration:none}
+.also{padding-top:18px;border-top:1px solid var(--border);font-size:14px;color:var(--body)}
+.also p{margin:0 0 8px}
+.also strong{color:var(--blue)}
 
-<div class="year-group"><h3 class="year">2026</h3>
-<article class="pub" data-category="unlearning" id="P3"><span class="pub-id">P3</span><div><div class="pub-title">μ2-Bench: A Multilingual Machine Unlearning Benchmark</div><div class="authors"><strong class="me">Kyomin Hwang*</strong>, Hyeonjin Kim*, Hyunho Lee*, Yearim Kim*, Yeji Song, Nojun Kwak</div><div class="venue">arXiv, 2026</div><div class="tags"><span class="tag scope-tag">Machine Unlearning</span><span class="tag">Machine Unlearning</span><a class="paper" href="https://arxiv.org/abs/2609.20945">Paper ↗</a></div></div></article>
-<article class="pub" data-category="compression" id="C8"><span class="pub-id">C8</span><div><div class="pub-title">Zero-Shot Quantization for Object Detectors using Off-the-Shelf Generative Models</div><div class="authors">Hyunho Lee*, <strong class="me">Kyomin Hwang*</strong>, Hyeonjin Kim*, Suyoung Kim, Sunghyun Wee, Nojun Kwak</div><div class="venue">ECCV, 2026</div><div class="tags"><span class="tag scope-tag">Model Compression</span><span class="tag">Zero-Shot Quantization</span><a class="paper" href="https://arxiv.org/abs/2606.31456">Paper ↗</a></div></div></article>
-<article class="pub" data-category="aix" id="W4"><span class="pub-id">W4</span><div><div class="pub-title">Team MKC at CLPsych 2026: Capturing and Characterizing Mental Health Changes through Social Media Timeline Dynamics</div><div class="authors"><strong class="me">Kyomin Hwang*</strong>, Hyeonjin Kim*, Hyunho Lee*, Nojun Kwak</div><div class="venue">CLPsych @ ACL (Oral), 2026</div><div class="tags"><span class="tag scope-tag">AI + X</span><span class="tag">Psychology</span><a class="paper" href="https://aclanthology.org/2026.clpsych-1.44/">Paper ↗</a></div></div></article>
-<article class="pub" data-category="compression" id="C7"><span class="pub-id">C7</span><div><div class="pub-title">ReSpinQuant: Efficient Layer-Wise LLM Quantization via Subspace Residual Rotation Approximation</div><div class="authors">Suyoung Kim, Sunghyun Wee*, Hyeonjin Kim*, <strong class="me">Kyomin Hwang*</strong>, Hyunho Lee*, Nojun Kwak</div><div class="venue">ICML, 2026</div><div class="tags"><span class="tag scope-tag">Model Compression</span><span class="tag">Quantization</span><a class="paper" href="https://arxiv.org/abs/2604.11080">Paper ↗</a></div></div></article>
-<article class="pub" data-category="aix" id="C6"><span class="pub-id">C6</span><div><div class="pub-title">When Do Coupons Persuade? Experimental Evidence from Large-Scale Behavioral Data in Advertising</div><div class="authors">Eunjin Anna Kim, <strong class="me">Kyomin Hwang</strong>, Hyeonjin Kim, Yun Kim, Junmo Koo, Nojun Kwak</div><div class="venue">ICORIA, 2026</div><div class="tags"><span class="tag scope-tag">AI + X</span><span class="tag">Advertising</span><span class="note">Paper link unavailable</span></div></div></article>
-<article class="pub" data-category="unlearning" id="C5"><span class="pub-id">C5</span><div><div class="pub-title">Knowledge Beyond Language: Bridging the Gap in Multilingual Machine Unlearning Evaluation</div><div class="authors"><strong class="me">Kyomin Hwang*</strong>, Hyeonjin Kim*, Sangyeon Cho, Nojun Kwak</div><div class="venue">ACL Main Track, 2026</div><div class="tags"><span class="tag scope-tag">Machine Unlearning</span><span class="tag">Machine Unlearning</span><a class="paper" href="https://aclanthology.org/2026.acl-long.1105/">Paper ↗</a></div></div></article>
-<article class="pub" data-category="aix" id="W3"><span class="pub-id">W3</span><div><div class="pub-title">Retrieval-Augmented Generation Based Nurse Observation Extraction</div><div class="authors"><strong class="me">Kyomin Hwang</strong>, Nojun Kwak</div><div class="venue">Clinical NLP @ LREC, 2026</div><div class="tags"><span class="tag scope-tag">AI + X</span><span class="tag">Healthcare</span><a class="paper" href="https://aclanthology.org/2026.clinicalnlp-1.8/">Paper ↗</a></div></div></article>
-<article class="pub" data-category="aix" id="C4"><span class="pub-id">C4</span><div><div class="pub-title">Modeling Persuasion Knowledge Activation through LLM-Based Simulation</div><div class="authors">Eunjin Anna Kim, Esther Thorson, <strong class="me">Kyomin Hwang</strong>, Hyeonjin Kim, Nojun Kwak</div><div class="venue">ICA, 2026</div><div class="tags"><span class="tag scope-tag">AI + X</span><span class="tag">Advertising</span><span class="note">Paper link unavailable</span></div></div></article>
-</div>
+/* News */
+.list{background:#fff;border:1px solid var(--border);border-radius:8px;overflow:hidden}
+.item{display:grid;grid-template-columns:84px minmax(0,1fr);gap:10px;padding:9px 14px;border-bottom:1px solid var(--border);font-size:14px}
+.item:last-child{border-bottom:0}
+.date{font-size:13px;color:var(--muted)}
+details.more{margin-top:12px}
+details.more summary{cursor:pointer;font-size:13px;font-weight:500;color:var(--link)}
+details.more .list{margin-top:10px}
 
-<div class="year-group"><h3 class="year">2025</h3>
-<article class="pub" data-category="compression safety" id="P2"><span class="pub-id">P2</span><div><div class="pub-title">Safety-Preserving PTQ via Contrastive Alignment Loss</div><div class="authors">Sunghyun Wee, Suyoung Kim*, Hyeonjin Kim*, <strong class="me">Kyomin Hwang*</strong>, Nojun Kwak</div><div class="venue">arXiv, 2025 · formerly “Alignment-Aware Quantization for LLM Safety”</div><div class="tags"><span class="tag scope-tag">Model Compression</span><span class="tag scope-tag">AI Safety</span><span class="tag">Quantization</span><span class="tag">LLM Safety</span><a class="paper" href="https://arxiv.org/abs/2511.07842">Paper ↗</a></div></div></article>
-<article class="pub" data-category="unlearning" id="P1"><span class="pub-id">P1</span><div><div class="pub-title">Uncovering the Potential Risks in Unlearning: Danger of English-only Unlearning in Multilingual LLMs</div><div class="authors"><strong class="me">Kyomin Hwang*</strong>, Hyeonjin Kim*, Seungyeon Kim, Sunghyun Wee, Nojun Kwak</div><div class="venue">arXiv, 2025</div><div class="tags"><span class="tag scope-tag">Machine Unlearning</span><span class="tag">Machine Unlearning</span><a class="paper" href="https://arxiv.org/abs/2510.23949">Paper ↗</a></div></div></article>
-<article class="pub" data-category="domain" id="J2"><span class="pub-id">J2</span><div><div class="pub-title">Mitigating the Bias in the Model for Continual Test-Time Adaptation</div><div class="authors">Inseop Chung, <strong class="me">Kyomin Hwang</strong>, Jayeon Yoo, Nojun Kwak</div><div class="venue">IEEE Access, 2025</div><div class="tags"><span class="tag scope-tag">Generalization &amp; Adaptation</span><span class="tag">Test-Time Adaptation</span><a class="paper" href="https://ieeexplore.ieee.org/abstract/document/11141419">Paper ↗</a></div></div></article>
-<article class="pub" data-category="domain" id="C3"><span class="pub-id">C3</span><div><div class="pub-title">Unlocking the Potential of Unlabeled Data in Semi-supervised Domain Generalization</div><div class="authors">Dongkwan Lee*, <strong class="me">Kyomin Hwang*</strong>, Nojun Kwak</div><div class="venue">CVPR, 2025</div><div class="tags"><span class="tag scope-tag">Generalization &amp; Adaptation</span><span class="tag">Domain Generalization</span><span class="tag">Semi-supervised Learning</span><a class="paper" href="https://arxiv.org/abs/2503.13915">Paper ↗</a></div></div></article>
-</div>
+/* Publications */
+.legend{margin:0 0 12px;font-size:13px;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:6px}
+.filters button{padding:7px 13px;border:1px solid var(--border);border-radius:18px;background:#fff;color:var(--blue);font:inherit;font-size:13px;cursor:pointer}
+.filters button:hover{border-color:var(--blue)}
+.filters button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.year{margin:28px 0 2px;padding-bottom:6px;border-bottom:2px solid var(--blue);font-size:20px}
+.pub{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;padding:14px 8px;border-bottom:1px solid var(--border);scroll-margin-top:70px}
+.pub:target{background:#fbf7ea;box-shadow:inset 3px 0 0 var(--gold)}
+.where{font-size:13px;font-weight:700;line-height:1.3;color:var(--blue)}
+.where.minor{font-weight:500;color:var(--muted)}
+.pub-id{display:block;margin-top:3px;font-size:11px;font-weight:500;color:var(--muted)}
+.pub-title{font-weight:600;line-height:1.4}
+.authors{margin-top:2px;font-size:14px;color:#4c5464}
+.me{color:var(--blue);font-weight:700}
+.detail{margin-top:2px;font-size:13px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:8px}
+.tag{padding:2px 8px;border-radius:5px;background:var(--chip);color:var(--blue);font-size:11px}
+.tag.scope{background:var(--blue);color:#fff}
+.tag.award{background:#fbf3d6;color:#6b5a1e;font-weight:600}
+.paper{margin-left:2px;font-size:12px;font-weight:600}
+.note{font-size:12px;color:var(--muted)}
 
-<div class="year-group"><h3 class="year">2024</h3>
-<article class="pub" data-category="interpretability" id="C2"><span class="pub-id">C2</span><div><div class="pub-title">Deep Support Vectors</div><div class="authors">JunHoo Lee, Hyunho Lee, <strong class="me">Kyomin Hwang</strong>, Nojun Kwak</div><div class="venue">NeurIPS, 2024</div><div class="tags"><span class="tag scope-tag">Interpretability</span><span class="tag">Interpretability</span><a class="paper" href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/d60e14c19cd6e0fc38556ad29ac8fbc9-Abstract-Conference.html">Paper ↗</a></div></div></article>
-<article class="pub" data-category="safety" id="W2"><span class="pub-id">W2</span><div><div class="pub-title">Do not think about pink elephant!</div><div class="authors"><strong class="me">Kyomin Hwang*</strong>, Suyoung Kim*, JunHoo Lee*, Nojun Kwak</div><div class="venue">Responsible Generative AI Workshop (ReGenAI) @ CVPR, 2024</div><div class="tags"><span class="tag scope-tag">AI Safety</span><span class="tag">Generative AI Safety</span><a class="paper" href="https://arxiv.org/abs/2404.15154">Paper ↗</a></div></div></article>
-<article class="pub" data-category="other" id="W1"><span class="pub-id">W1</span><div><div class="pub-title">NICE: CVPR 2023 Challenge on Zero-shot Image Captioning</div><div class="authors">Taehoon Kim, Pyunghwan Ahn, …, <strong class="me">Kyomin Hwang</strong>, Wonsik Shin, Kamin Lee, Wonhark Park, Dongkwan Lee, Nojun Kwak, …, Mingmao Sun (42 authors)</div><div class="venue">NICE Workshop @ CVPR (Challenge Report), 2024</div><div class="tags"><span class="tag scope-tag">Others</span><span class="tag">Multimodal Learning</span><a class="paper" href="https://arxiv.org/abs/2309.01961">Paper ↗</a></div></div></article>
-<article class="pub" data-category="other" id="J1"><span class="pub-id">J1</span><div><div class="pub-title">Fusing Bi-directional Global–Local Features for Single Image Super-Resolution</div><div class="authors"><strong class="me">Kyomin Hwang*</strong>, Gangjoon Yoon*, Jinjoo Song, Sang Min Yoon</div><div class="venue">Engineering Applications of Artificial Intelligence, 2024</div><div class="tags"><span class="tag scope-tag">Others</span><span class="tag">Super Resolution</span><a class="paper" href="https://www.sciencedirect.com/science/article/abs/pii/S0952197623015208">Paper ↗</a></div></div></article>
-</div>
+/* Honors & activities */
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 32px}
+.cols>div{scroll-margin-top:70px}
+.cols h3{margin-bottom:10px;font-size:20px}
+.plain{margin:0;padding:0;list-style:none;font-size:14px}
+.plain li{padding:7px 0;border-bottom:1px solid var(--border)}
+.plain li:last-child{border-bottom:0}
 
-<div class="year-group"><h3 class="year">2021</h3>
-<article class="pub" data-category="other" id="C1"><span class="pub-id">C1</span><div><div class="pub-title">A Study of CNN-Based Human Behavior Recognition with Channel State Information</div><div class="authors"><strong class="me">Kyomin Hwang</strong>, Sang-Chul Kim</div><div class="venue">ICOIN, 2021</div><div class="tags"><span class="tag scope-tag">Others</span><span class="tag">Human Action Recognition</span><a class="paper" href="https://ieeexplore.ieee.org/abstract/document/9333879">Paper ↗</a></div></div></article>
-</div>
+@media(max-width:680px){
+  body{font-size:15px}
+  main{padding:26px 18px 40px}
+  h1{font-size:32px}
+  nav.top{gap:14px}
+  .hero{grid-template-columns:minmax(0,1fr) 92px;grid-template-areas:"id photo" "pitch pitch";column-gap:16px}
+  .thesis{font-size:21px}
+  .question{font-size:20px}
+  .setting{grid-template-columns:minmax(0,1fr)}
+  .pub{grid-template-columns:minmax(0,1fr);gap:4px}
+  .pub-id{display:inline;margin:0 0 0 8px}
+  .cols{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
 
-</div></section>
+<nav aria-label="Page sections" class="top">
+  <a class="brand" href="#top">Kyomin Hwang</a>
+  <a href="#research">Research</a>
+  <a href="#news">News</a>
+  <a href="#publications">Publications</a>
+  <a href="#honors">Honors &amp; Activities</a>
+</nav>
 
-<section class="band" id="honors"><h2>Honors &amp; Awards</h2><div class="list">
-<div class="item">Best Paper Award @ ICORIA 2026 (June 2026)</div>
-<div class="item">Gold Reviewer @ ICML 2026 (May 2026)</div>
-<div class="item">Software University AI Contest Participation Award, IITP, Korea (Nov. 2022)</div>
-<div class="item">Capstone Design Contest Excellence Award, Kookmin University, Korea (Jun. 2022)</div>
-<div class="item">HAICON2021 Special Prize, NIS &amp; NSR, Korea (Nov. 2021)</div>
-<div class="item">HAICON2021 Grand Prize, NIS &amp; NSR, Korea (Nov. 2021)</div>
-<div class="item">National Science &amp; Technology Scholarship, KOSAF, Korea (Jan. 2021 – Dec. 2022)</div>
-<div class="item">S&amp;T Scholarship, S&amp;T Foundation, Korea (Mar. 2021 – Dec. 2021)</div>
-<div class="item">Academic Excellence Scholarship, Kookmin University, Korea (Sep. 2017 – Dec. 2020)</div>
-</div></section>
+<main id="top">
 
-<section id="challenges"><h2>Challenges</h2><div class="list">
-<div class="item">MEDIQA-SYNUR Observation Extraction @ ClinicalNLP 2026 — 5th place</div>
-<div class="item">2023 Samsung AI Challenge: Camera-Invariant Domain Adaptation — 11th place, Samsung AIT</div>
-<div class="item">Zero-shot Image Captioning Evaluation (CVPR 2023 NICE Challenge) — 6th place, LG AI Research</div>
-<div class="item">SW University AI Contest — 17th place, IITP</div>
-<div class="item">AI Yangjae Hub Open-source AI Contest — 22nd place, Yang-jae AI Hub</div>
-<div class="item">HAICON 2021 — Grand Prize &amp; Special Prize, NIS &amp; NSR</div>
-</div></section>
+<header class="hero">
+  <div class="id">
+    <h1>Kyomin Hwang</h1>
+    <p class="role">I am a Ph.D. student at <a href="https://en.snu.ac.kr">Seoul National University</a>, advised by Professor <a href="http://mipal.snu.ac.kr/index.php/Nojun_Kwak">Nojun Kwak</a>. I received my bachelor's degree in Computer Science from <a href="https://www.kookmin.ac.kr/user/index.do">Kookmin University</a>.</p>
+  </div>
+  <a class="photo" href="https://kyominhwang.github.io/image/profile.png"><img alt="Kyomin Hwang" src="https://kyominhwang.github.io/image/profile.png"/></a>
+  <div class="pitch">
+    <p class="thesis">I study <strong>how learned representations behave across domains, models, and languages</strong>.</p>
+    <p class="lead">Representations learned in one setting are routinely applied in another: data distributions shift, models are compressed, and a single model serves many languages. I examine which aspects of a representation are preserved, which are lost, and which persist despite attempts to remove them, and I develop methods and evaluation metrics to transfer, preserve, or remove learned knowledge reliably.</p>
+    <div class="contacts"><a href="mailto:kyomin98@snu.ac.kr">Email</a><a href="https://scholar.google.com/citations?user=k4TQ414AAAAJ&amp;hl=en">Google Scholar</a><a href="https://github.com/KyominHwang/">GitHub</a></div>
+    <p class="venues">Selected venues: <b>CVPR</b> · <b>NeurIPS</b> · <b>ICML</b> · <b>ECCV</b> · <b>ACL</b></p>
+  </div>
+</header>
 
-<section class="band" id="teaching"><h2>Teaching</h2><div class="list">
-<div class="item">Assistant Instructor, KDB-SNU AI Non-degree Course, 2023 — Seoul National University</div>
-<div class="item">Assistant Instructor, Computer Programming, 2022 — Kookmin University</div>
-<div class="item">Assistant Instructor, Software Project, 2021 — Kookmin University</div>
-<div class="item">Assistant Instructor, Numerical Analysis, 2021 — Kookmin University</div>
-<div class="item">Assistant Instructor, Computer Programming, 2020 — Kookmin University</div>
-</div></section>
+<section id="research">
+  <h2>Research</h2>
+  <p class="question">Do learned representations remain consistent when the domain, the model, or the language changes?</p>
+  <p class="idea">I hypothesize that the extent to which a representation is shared across these settings determines whether learned knowledge is transferred, lost, or retained despite attempted removal.</p>
 
-<section id="reviewer"><h2>Reviewer</h2><div class="list">
-<div class="item"><strong>Conference</strong><br/>ICML 2027 · ARR 2026 October · AAAI 2027 · AAAI 2026 · ICML 2026 · LREC-ClinicalNLP 2026 · ECCV 2026 · NeurIPS 2026 · ACL-CLPsych 2026</div>
-<div class="item"><strong>Journal</strong><br/>TCSVT 2025</div>
-</div></section>
+  <article class="setting">
+    <div class="eyebrow">Across Domains</div>
+    <h3>Are learned representations preserved under domain shift?</h3>
+    <div>
+      <p class="answer">Generalization to unseen domains requires features that separate classes without encoding domain-specific information.</p>
+      <ul>
+        <li>In semi-supervised domain generalization, I show that low-confidence unlabeled samples, which existing methods discard, can be exploited through contrastive learning to obtain more class-discriminative and less domain-specific features. <a class="ref" href="#C3">C3 · CVPR 2025</a></li>
+        <li>In continual test-time adaptation, I co-developed a method that mitigates the prediction bias arising during online adaptation by aligning target features with class prototypes. <a class="ref" href="#J2">J2 · IEEE Access 2025</a></li>
+      </ul>
+    </div>
+  </article>
 
-<footer>Based on a template by <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a>.</footer></main><script>const buttons=[...document.querySelectorAll('[data-filter]')];function filter(key){buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===key)));document.querySelectorAll('.pub').forEach(p=>p.hidden=key!=='all'&&!p.dataset.category.split(" ").includes(key));document.querySelectorAll('.year-group').forEach(g=>g.hidden=!g.querySelector('.pub:not([hidden])'));}buttons.forEach(b=>b.addEventListener('click',()=>filter(b.dataset.filter)));</script></body></html>
+  <article class="setting">
+    <div class="eyebrow">Across Models</div>
+    <h3>Are learned representations preserved under model compression?</h3>
+    <div>
+      <p class="answer">Compression can alter model behavior in ways that standard metrics, such as perplexity, do not capture.</p>
+      <ul>
+        <li>I co-developed a quantization objective that aligns a quantized LLM with its safety-tuned counterpart, motivated by the finding that quantized LLMs with comparable perplexity can differ substantially in safety alignment. <a class="ref" href="#P2">P2 · arXiv 2025</a></li>
+        <li>I also co-developed layer-wise activation rotations with minimal inference overhead for LLM quantization, and a zero-shot quantization method for object detectors that uses generated images in place of the original training data. <a class="ref" href="#C7">C7 · ICML 2026</a> <a class="ref" href="#C8">C8 · ECCV 2026</a></li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="setting">
+    <div class="eyebrow">Across Languages</div>
+    <h3>Are learned representations shared across languages?</h3>
+    <div>
+      <p class="answer">Knowledge acquired in some languages is accessible in others, whereas its removal does not transfer consistently.</p>
+      <ul>
+        <li>I show that knowledge can be accessed in languages in which it was never presented, and that unlearning performed in some languages can leave the knowledge retrievable in others. <a class="ref" href="#P3">P3 · arXiv 2026</a> <a class="ref" href="#C5">C5 · ACL 2026</a></li>
+        <li>I show that English-only unlearning can cause a model to respond in a different language, which reference-based metrics misinterpret as successful forgetting. <a class="ref" href="#P1">P1 · arXiv 2025</a></li>
+      </ul>
+    </div>
+  </article>
+
+  <div class="also">
+    <p><strong>Related work.</strong> I have also examined what learned representations encode: I contributed to identifying support vectors in deep classifiers <a class="ref" href="#C2">C2 · NeurIPS 2024</a>, and I analyzed the representation space of text-to-image models to explain why negated prompts can elicit the content they prohibit <a class="ref" href="#W2">W2 · CVPR Workshop 2024</a>.</p>
+    <p><strong>Interdisciplinary collaborations.</strong> I collaborate with researchers in psychology, healthcare, and advertising, applying large language models to mental-health monitoring from social media timelines <a class="ref" href="#W4">W4</a>, clinical observation extraction from nurse dictations <a class="ref" href="#W3">W3</a>, and the analysis of persuasion <a class="ref" href="#C4">C4</a> <a class="ref" href="#C6">C6</a>.</p>
+  </div>
+</section>
+
+<section class="band" id="news">
+  <h2>Recent News</h2>
+  <div class="list">
+    <div class="item"><span class="date">06 / 2026</span><span>Best Paper Award at ICORIA 2026</span></div>
+    <div class="item"><span class="date">06 / 2026</span><span>First-author paper accepted at ECCV 2026</span></div>
+    <div class="item"><span class="date">05 / 2026</span><span>First-author paper accepted at CLPsych @ ACL 2026 (Oral)</span></div>
+    <div class="item"><span class="date">05 / 2026</span><span>Gold Reviewer (Top 25%) at ICML 2026</span></div>
+    <div class="item"><span class="date">05 / 2026</span><span>Paper accepted at ICORIA 2026</span></div>
+    <div class="item"><span class="date">04 / 2026</span><span>Paper accepted at ICML 2026</span></div>
+    <div class="item"><span class="date">04 / 2026</span><span>First-author paper accepted at ACL 2026 Main Track</span></div>
+    <div class="item"><span class="date">03 / 2026</span><span>First-author paper accepted at Clinical NLP @ LREC 2026</span></div>
+    <div class="item"><span class="date">01 / 2026</span><span>Paper accepted at ICA 2026</span></div>
+  </div>
+  <details class="more">
+    <summary>Earlier news (2020 – 2025)</summary>
+    <div class="list">
+      <div class="item"><span class="date">08 / 2025</span><span>Paper accepted at IEEE Access</span></div>
+      <div class="item"><span class="date">02 / 2025</span><span>First-author paper accepted at CVPR 2025</span></div>
+      <div class="item"><span class="date">09 / 2024</span><span>Paper accepted at NeurIPS 2024</span></div>
+      <div class="item"><span class="date">06 / 2024</span><span>Research scientist internship at Naver Cloud (Document Understanding)</span></div>
+      <div class="item"><span class="date">03 / 2024</span><span>First-author paper accepted at ReGenAI @ CVPR 2024</span></div>
+      <div class="item"><span class="date">01 / 2024</span><span>First-author paper accepted at Engineering Applications of Artificial Intelligence</span></div>
+      <div class="item"><span class="date">12 / 2022</span><span>Participation Award at SW University AI Contest (IITP), team leader</span></div>
+      <div class="item"><span class="date">11 / 2021</span><span>Grand &amp; Special Prize at HAICON 2021 (NIS, NSR), team leader</span></div>
+      <div class="item"><span class="date">11 / 2020</span><span>First-author paper accepted at ICOIN 2021</span></div>
+    </div>
+  </details>
+</section>
+
+<section id="publications">
+  <h2>Publications</h2>
+  <p class="legend">* Equal contribution · C = Conference · W = Workshop · J = Journal · P = Preprint</p>
+  <div aria-label="Filter publications" class="filters" role="group">
+    <button aria-pressed="true" data-filter="all" type="button">All</button>
+    <button aria-pressed="false" data-filter="domains" type="button">Across Domains</button>
+    <button aria-pressed="false" data-filter="models" type="button">Across Models</button>
+    <button aria-pressed="false" data-filter="languages" type="button">Across Languages</button>
+    <button aria-pressed="false" data-filter="safety" type="button">AI Safety</button>
+    <button aria-pressed="false" data-filter="interpretability" type="button">Interpretability</button>
+    <button aria-pressed="false" data-filter="aix" type="button">AI + X</button>
+    <button aria-pressed="false" data-filter="other" type="button">Others</button>
+  </div>
+
+  <div id="pubs">
+
+  <div class="year-group"><h3 class="year">2026</h3>
+    <article class="pub" data-category="languages" id="P3"><div class="where minor">arXiv<span class="pub-id">P3</span></div><div><div class="pub-title">μ<sup>2</sup>-Bench: A Multilingual Machine Unlearning Benchmark</div><div class="authors"><strong class="me">Kyomin Hwang*</strong>, Hyeonjin Kim*, Hyunho Lee*, Yearim Kim*, Yeji Song, Nojun Kwak</div><div class="tags"><span class="tag scope">Across Languages</span><span class="tag">Machine Unlearning</span><a class="paper" href="https://arxiv.org/abs/2609.20945">Paper ↗</a></div></div></article>
+    <article class="pub" data-category="models" id="C8"><div class="where">ECCV<span class="pub-id">C8</span></div><div><div class="pub-title">Zero-Shot Quantization for Object Detectors using Off-the-Shelf Generative Models</div><div class="authors">Hyunho Lee*, <strong class="me">Kyomin Hwang*</strong>, Hyeonjin Kim*, Suyoung Kim, Sunghyun Wee, Nojun Kwak</div><div class="tags"><span class="tag scope">Across Models</span><span class="tag">Zero-Shot Quantization</span><a class="paper" href="https://arxiv.org/abs/2606.31456">Paper ↗</a></div></div></article>
+    <article class="pub" data-category="aix" id="W4"><div class="where minor">ACL Workshop<span class="pub-id">W4</span></div><div><div class="pub-title">Team MKC at CLPsych 2026: Capturing and Characterizing Mental Health Changes through Social Media Timeline Dynamics</div><div class="authors"><strong class="me">Kyomin Hwang*</strong>, Hyeonjin Kim*, Hyunho Lee*, Nojun Kwak</div><div class="detail">CLPsych Workshop · Oral</div><div class="tags"><span class="tag scope">AI + X</span><span class="tag">Psychology</span><a class="paper" href="https://aclanthology.org/2026.clpsych-1.44/">Paper ↗</a></div></div></article>
+    <article class="pub" data-category="models" id="C7"><div class="where">ICML<span class="pub-id">C7</span></div><div><div class="pub-title">ReSpinQuant: Efficient Layer-Wise LLM Quantization via Subspace Residual Rotation Approximation</div><div class="authors">Suyoung Kim, Sunghyun Wee*, Hyeonjin Kim*, <strong class="me">Kyomin Hwang*</strong>, Hyunho Lee*, Nojun Kwak</div><div class="tags"><span class="tag scope">Across Models</span><span class="tag">Quantization</span><a class="paper" href="https://arxiv.org/abs/2604.11080">Paper ↗</a></div></div></article>
+    <article class="pub" data-category="aix" id="C6"><div class="where">ICORIA<span class="pub-id">C6</span></div><div><div class="pub-title">When Do Coupons Persuade? Experimental Evidence from Large-Scale Behavioral Data in Advertising</div><div class="authors">Eunjin Anna Kim, <strong class="me">Kyomin Hwang</strong>, Hyeonjin Kim, Yun Kim, Junmo Koo, Nojun Kwak</div><div class="tags"><span class="tag scope">AI + X</span><span class="tag">Advertising</span><span class="note">Paper link unavailable</span></div></div></article>
+    <article class="pub" data-category="languages" id="C5"><div class="where">ACL<span class="pub-id">C5</span></div><div><div class="pub-title">Knowledge Beyond Language: Bridging the Gap in Multilingual Machine Unlearning Evaluation</div><div class="authors"><strong class="me">Kyomin Hwang*</strong>, Hyeonjin Kim*, Sangyeon Cho, Nojun Kwak</div><div class="detail">Main Track</div><div class="tags"><span class="tag scope">Across Languages</span><span class="tag">Machine Unlearning</span><a class="paper" href="https://aclanthology.org/2026.acl-long.1105/">Paper ↗</a></div></div></article>
+    <article class="pub" data-category="aix" id="W3"><div class="where minor">LREC Workshop<span class="pub-id">W3</span></div><div><div class="pub-title">Retrieval-Augmented Generation Based Nurse Observation Extraction</div><div class="authors"><strong class="me">Kyomin Hwang</strong>, Nojun Kwak</div><div class="detail">Clinical NLP Workshop</div><div class="tags"><span class="tag scope">AI + X</span><span class="tag">Healthcare</span><a class="paper" href="https://aclanthology.org/2026.clinicalnlp-1.8/">Paper ↗</a></div></div></article>
+    <article class="pub" data-category="aix" id="C4"><div class="where">ICA<span class="pub-id">C4</span></div><div><div class="pub-title">Modeling Persuasion Knowledge Activation through LLM-Based Simulation</div><div class="authors">Eunjin Anna Kim, Esther Thorson, <strong class="me">Kyomin Hwang</strong>, Hyeonjin Kim, Nojun Kwak</div><div class="tags"><span class="tag scope">AI + X</span><span class="tag">Advertising</span><span class="note">Paper link unavailable</span></div></div></article>
+  </div>
+
+  <div class="year-group"><h3 class="year">2025</h3>
+    <article class="pub" data-category="models safety" id="P2"><div class="where minor">arXiv<span class="pub-id">P2</span></div><div><div class="pub-title">Safety-Preserving PTQ via Contrastive Alignment Loss</div><div class="authors">Sunghyun Wee, Suyoung Kim*, Hyeonjin Kim*, <strong class="me">Kyomin Hwang*</strong>, Nojun Kwak</div><div class="detail">Formerly “Alignment-Aware Quantization for LLM Safety”</div><div class="tags"><span class="tag scope">Across Models</span><span class="tag scope">AI Safety</span><span class="tag">Quantization</span><span class="tag">LLM Safety</span><a class="paper" href="https://arxiv.org/abs/2511.07842">Paper ↗</a></div></div></article>
+    <article class="pub" data-category="languages" id="P1"><div class="where minor">arXiv<span class="pub-id">P1</span></div><div><div class="pub-title">Uncovering the Potential Risks in Unlearning: Danger of English-only Unlearning in Multilingual LLMs</div><div class="authors"><strong class="me">Kyomin Hwang*</strong>, Hyeonjin Kim*, Seungyeon Kim, Sunghyun Wee, Nojun Kwak</div><div class="tags"><span class="tag scope">Across Languages</span><span class="tag">Machine Unlearning</span><a class="paper" href="https://arxiv.org/abs/2510.23949">Paper ↗</a></div></div></article>
+    <article class="pub" data-category="domains" id="J2"><div class="where">IEEE Access<span class="pub-id">J2</span></div><div><div class="pub-title">Mitigating the Bias in the Model for Continual Test-Time Adaptation</div><div class="authors">Inseop Chung, <strong class="me">Kyomin Hwang</strong>, Jayeon Yoo, Nojun Kwak</div><div class="tags"><span class="tag scope">Across Domains</span><span class="tag">Test-Time Adaptation</span><a class="paper" href="https://ieeexplore.ieee.org/abstract/document/11141419">Paper ↗</a></div></div></article>
+    <article class="pub" data-category="domains" id="C3"><div class="where">CVPR<span class="pub-id">C3</span></div><div><div class="pub-title">Unlocking the Potential of Unlabeled Data in Semi-supervised Domain Generalization</div><div class="authors">Dongkwan Lee*, <strong class="me">Kyomin Hwang*</strong>, Nojun Kwak</div><div class="tags"><span class="tag scope">Across Domains</span><span class="tag">Domain Generalization</span><span class="tag">Semi-supervised Learning</span><a class="paper" href="https://arxiv.org/abs/2503.13915">Paper ↗</a></div></div></article>
+  </div>
+
+  <div class="year-group"><h3 class="year">2024</h3>
+    <article class="pub" data-category="interpretability" id="C2"><div class="where">NeurIPS<span class="pub-id">C2</span></div><div><div class="pub-title">Deep Support Vectors</div><div class="authors">JunHoo Lee, Hyunho Lee, <strong class="me">Kyomin Hwang</strong>, Nojun Kwak</div><div class="tags"><span class="tag scope">Interpretability</span><a class="paper" href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/d60e14c19cd6e0fc38556ad29ac8fbc9-Abstract-Conference.html">Paper ↗</a></div></div></article>
+    <article class="pub" data-category="safety" id="W2"><div class="where minor">CVPR Workshop<span class="pub-id">W2</span></div><div><div class="pub-title">Do not think about pink elephant!</div><div class="authors"><strong class="me">Kyomin Hwang*</strong>, Suyoung Kim*, JunHoo Lee*, Nojun Kwak</div><div class="detail">Responsible Generative AI Workshop (ReGenAI)</div><div class="tags"><span class="tag scope">AI Safety</span><span class="tag">Generative AI Safety</span><a class="paper" href="https://arxiv.org/abs/2404.15154">Paper ↗</a></div></div></article>
+    <article class="pub" data-category="other" id="W1"><div class="where minor">CVPR Workshop<span class="pub-id">W1</span></div><div><div class="pub-title">NICE: CVPR 2023 Challenge on Zero-shot Image Captioning</div><div class="authors">Taehoon Kim, Pyunghwan Ahn, …, <strong class="me">Kyomin Hwang</strong>, Wonsik Shin, Kamin Lee, Wonhark Park, Dongkwan Lee, Nojun Kwak, …, Mingmao Sun (42 authors)</div><div class="detail">NICE Workshop · Challenge Report</div><div class="tags"><span class="tag scope">Others</span><span class="tag">Multimodal Learning</span><a class="paper" href="https://arxiv.org/abs/2309.01961">Paper ↗</a></div></div></article>
+    <article class="pub" data-category="other" id="J1"><div class="where">EAAI<span class="pub-id">J1</span></div><div><div class="pub-title">Fusing Bi-directional Global–Local Features for Single Image Super-Resolution</div><div class="authors"><strong class="me">Kyomin Hwang*</strong>, Gangjoon Yoon*, Jinjoo Song, Sang Min Yoon</div><div class="detail">Engineering Applications of Artificial Intelligence</div><div class="tags"><span class="tag scope">Others</span><span class="tag">Super Resolution</span><a class="paper" href="https://www.sciencedirect.com/science/article/abs/pii/S0952197623015208">Paper ↗</a></div></div></article>
+  </div>
+
+  <div class="year-group"><h3 class="year">2021</h3>
+    <article class="pub" data-category="other" id="C1"><div class="where">ICOIN<span class="pub-id">C1</span></div><div><div class="pub-title">A Study of CNN-Based Human Behavior Recognition with Channel State Information</div><div class="authors"><strong class="me">Kyomin Hwang</strong>, Sang-Chul Kim</div><div class="tags"><span class="tag scope">Others</span><span class="tag">Human Action Recognition</span><a class="paper" href="https://ieeexplore.ieee.org/abstract/document/9333879">Paper ↗</a></div></div></article>
+  </div>
+
+  </div>
+</section>
+
+<section class="band" id="honors">
+  <h2>Honors &amp; Activities</h2>
+  <div class="cols">
+    <div>
+      <h3>Honors &amp; Awards</h3>
+      <ul class="plain">
+        <li>Best Paper Award @ ICORIA 2026 (June 2026)</li>
+        <li>Gold Reviewer (Top 25%) @ ICML 2026 (May 2026)</li>
+        <li>Software University AI Contest Participation Award, IITP, Korea (Nov. 2022)</li>
+        <li>Capstone Design Contest Excellence Award, Kookmin University, Korea (Jun. 2022)</li>
+        <li>HAICON2021 Special Prize, NIS &amp; NSR, Korea (Nov. 2021)</li>
+        <li>HAICON2021 Grand Prize, NIS &amp; NSR, Korea (Nov. 2021)</li>
+        <li>National Science &amp; Technology Scholarship, KOSAF, Korea (Jan. 2021 – Dec. 2022)</li>
+        <li>S&amp;T Scholarship, S&amp;T Foundation, Korea (Mar. 2021 – Dec. 2021)</li>
+        <li>Academic Excellence Scholarship, Kookmin University, Korea (Sep. 2017 – Dec. 2020)</li>
+      </ul>
+    </div>
+    <div id="challenges">
+      <h3>Challenges</h3>
+      <ul class="plain">
+        <li>MEDIQA-SYNUR Observation Extraction @ ClinicalNLP 2026 — 5th place</li>
+        <li>2023 Samsung AI Challenge: Camera-Invariant Domain Adaptation — 11th place, Samsung AIT</li>
+        <li>Zero-shot Image Captioning Evaluation (CVPR 2023 NICE Challenge) — 6th place, LG AI Research</li>
+        <li>SW University AI Contest — 17th place, IITP</li>
+        <li>AI Yangjae Hub Open-source AI Contest — 22nd place, Yang-jae AI Hub</li>
+        <li>HAICON 2021 — Grand Prize &amp; Special Prize, NIS &amp; NSR</li>
+      </ul>
+    </div>
+    <div id="teaching">
+      <h3>Teaching</h3>
+      <ul class="plain">
+        <li>Assistant Instructor, KDB-SNU AI Non-degree Course, 2023 — Seoul National University</li>
+        <li>Assistant Instructor, Computer Programming, 2022 — Kookmin University</li>
+        <li>Assistant Instructor, Software Project, 2021 — Kookmin University</li>
+        <li>Assistant Instructor, Numerical Analysis, 2021 — Kookmin University</li>
+        <li>Assistant Instructor, Computer Programming, 2020 — Kookmin University</li>
+      </ul>
+    </div>
+    <div id="reviewer">
+      <h3>Reviewer</h3>
+      <ul class="plain">
+        <li><strong>Conference</strong><br/>ICML 2027 · ARR 2026 October · AAAI 2027 · AAAI 2026 · ICML 2026 · LREC-ClinicalNLP 2026 · ECCV 2026 · NeurIPS 2026 · ACL-CLPsych 2026</li>
+        <li><strong>Journal</strong><br/>TCSVT 2025</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>Based on a template by <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron</a>.</footer>
+
+</main>
+
+<script>
+const buttons=[...document.querySelectorAll('[data-filter]')];
+function filter(key){
+  buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===key)));
+  document.querySelectorAll('.pub').forEach(p=>p.hidden=key!=='all'&&!p.dataset.category.split(' ').includes(key));
+  document.querySelectorAll('.year-group').forEach(g=>g.hidden=!g.querySelector('.pub:not([hidden])'));
+}
+buttons.forEach(b=>b.addEventListener('click',()=>filter(b.dataset.filter)));
+
+// A paper chip in the Research section must always land on a visible entry.
+function reveal(){
+  const target=document.getElementById(location.hash.slice(1));
+  if(target&&target.classList.contains('pub')&&target.hidden){filter('all');target.scrollIntoView();}
+}
+addEventListener('hashchange',reveal);
+reveal();
+</script>
+</body>
+</html>

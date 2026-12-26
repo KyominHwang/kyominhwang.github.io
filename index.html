@@ -43,29 +43,17 @@ footer{padding-top:15px;border-top:1px solid var(--border);font-size:12px;text-a
 .hero .pitch{grid-area:pitch}
 .hero .photo{grid-area:photo;align-self:start}
 .hero img{display:block;width:100%;border-radius:12px;border:3px solid var(--band)}
-.role{margin:10px 0 0;color:var(--body)}
-.thesis{margin:22px 0 10px;font:400 24px/1.35 'Crimson Pro',Georgia,serif;color:var(--ink)}
-.thesis strong{font-weight:600;color:var(--blue)}
-.lead{margin:0;max-width:62ch;color:var(--body)}
+.hero p{margin:12px 0 0;color:var(--body)}
 .contacts{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .contacts a{padding:7px 16px;border-radius:20px;background:var(--blue);color:#fff;font-size:13px;font-weight:500}
-.venues{margin:16px 0 0;font-size:13px;color:var(--muted)}
-.venues b{font-weight:600;color:var(--blue)}
+.hero .venues{margin-top:16px;font-size:13px;color:var(--muted)}
 
 /* Research */
-.question{margin:0 0 8px;font:400 23px/1.35 'Crimson Pro',Georgia,serif;color:var(--ink)}
-.idea{margin:0 0 24px;max-width:72ch;color:var(--body)}
-.setting{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px 32px;padding:22px 0;border-top:1px solid var(--border)}
-.eyebrow{grid-column:1/-1;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
-.setting h3{font-size:21px;font-weight:600;line-height:1.3}
-.answer{margin:0 0 8px;font-weight:500;color:var(--ink)}
-.setting ul{margin:0;padding-left:18px;color:var(--body)}
-.setting li{margin-bottom:6px;font-size:15px}
-.ref{display:inline-block;padding:3px 7px;border-radius:5px;background:var(--chip);color:var(--blue);font-size:11px;font-weight:600;line-height:1.3;white-space:nowrap}
-.ref:hover{background:var(--blue);color:#fff;text-decoration:none}
-.also{padding-top:18px;border-top:1px solid var(--border);font-size:14px;color:var(--body)}
-.also p{margin:0 0 8px}
-.also strong{color:var(--blue)}
+.intro{margin:0 0 22px;color:var(--body)}
+.setting{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 32px;padding:20px 0;border-top:1px solid var(--border)}
+.setting h3{font-size:21px;font-weight:600}
+.setting p{margin:0;color:var(--body)}
+.closing{margin:0;padding-top:20px;border-top:1px solid var(--border);color:var(--body)}
 
 /* News */
 .list{background:#fff;border:1px solid var(--border);border-radius:8px;overflow:hidden}
@@ -84,7 +72,6 @@ details.more .list{margin-top:10px}
 .filters button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
 .year{margin:28px 0 2px;padding-bottom:6px;border-bottom:2px solid var(--blue);font-size:20px}
 .pub{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;padding:14px 8px;border-bottom:1px solid var(--border);scroll-margin-top:70px}
-.pub:target{background:#fbf7ea;box-shadow:inset 3px 0 0 var(--gold)}
 .where{font-size:13px;font-weight:700;line-height:1.3;color:var(--blue)}
 .where.minor{font-weight:500;color:var(--muted)}
 .pub-id{display:block;margin-top:3px;font-size:11px;font-weight:500;color:var(--muted)}
@@ -113,8 +100,6 @@ details.more .list{margin-top:10px}
   h1{font-size:32px}
   nav.top{gap:14px}
   .hero{grid-template-columns:minmax(0,1fr) 92px;grid-template-areas:"id photo" "pitch pitch";column-gap:16px}
-  .thesis{font-size:21px}
-  .question{font-size:20px}
   .setting{grid-template-columns:minmax(0,1fr)}
   .pub{grid-template-columns:minmax(0,1fr);gap:4px}
   .pub-id{display:inline;margin:0 0 0 8px}
@@ -138,62 +123,36 @@ details.more .list{margin-top:10px}
 <header class="hero">
   <div class="id">
     <h1>Kyomin Hwang</h1>
-    <p class="role">I am a Ph.D. student at <a href="https://en.snu.ac.kr">Seoul National University</a>, advised by Professor <a href="http://mipal.snu.ac.kr/index.php/Nojun_Kwak">Nojun Kwak</a>. I received my bachelor's degree in Computer Science from <a href="https://www.kookmin.ac.kr/user/index.do">Kookmin University</a>.</p>
+    <p>I am a Ph.D. student at <a href="https://en.snu.ac.kr">Seoul National University</a>, advised by Professor <a href="http://mipal.snu.ac.kr/index.php/Nojun_Kwak">Nojun Kwak</a>. I received my bachelor's degree in Computer Science from <a href="https://www.kookmin.ac.kr/user/index.do">Kookmin University</a>.</p>
   </div>
   <a class="photo" href="https://kyominhwang.github.io/image/profile.png"><img alt="Kyomin Hwang" src="https://kyominhwang.github.io/image/profile.png"/></a>
   <div class="pitch">
-    <p class="thesis">I study <strong>how learned representations behave across domains, models, and languages</strong>.</p>
-    <p class="lead">Representations learned in one setting are routinely applied in another: data distributions shift, models are compressed, and a single model serves many languages. I examine which aspects of a representation are preserved, which are lost, and which persist despite attempts to remove them, and I develop methods and evaluation metrics to transfer, preserve, or remove learned knowledge reliably.</p>
+    <p>I study how learned representations behave across domains, models, and languages. Representations learned in one setting are routinely applied in another: data distributions shift, models are compressed, and a single model serves many languages. I examine which aspects of a representation are preserved, which are lost, and which persist despite attempts to remove them, and I develop methods and evaluation metrics to transfer, preserve, or remove learned knowledge reliably.</p>
     <div class="contacts"><a href="mailto:kyomin98@snu.ac.kr">Email</a><a href="https://scholar.google.com/citations?user=k4TQ414AAAAJ&amp;hl=en">Google Scholar</a><a href="https://github.com/KyominHwang/">GitHub</a></div>
-    <p class="venues">Selected venues: <b>CVPR</b> · <b>NeurIPS</b> · <b>ICML</b> · <b>ECCV</b> · <b>ACL</b></p>
+    <p class="venues">Selected venues: CVPR, NeurIPS, ICML, ECCV, ACL</p>
   </div>
 </header>
 
 <section id="research">
   <h2>Research</h2>
-  <p class="question">Do learned representations remain consistent when the domain, the model, or the language changes?</p>
-  <p class="idea">I hypothesize that the extent to which a representation is shared across these settings determines whether learned knowledge is transferred, lost, or retained despite attempted removal.</p>
+  <p class="intro">I hypothesize that the extent to which a representation is shared across settings determines whether learned knowledge is transferred, lost, or retained despite attempted removal. I examine this hypothesis in three settings.</p>
 
   <article class="setting">
-    <div class="eyebrow">Across Domains</div>
-    <h3>Are learned representations preserved under domain shift?</h3>
-    <div>
-      <p class="answer">Generalization to unseen domains requires features that separate classes without encoding domain-specific information.</p>
-      <ul>
-        <li>In semi-supervised domain generalization, I show that low-confidence unlabeled samples, which existing methods discard, can be exploited through contrastive learning to obtain more class-discriminative and less domain-specific features. <a class="ref" href="#C3">C3 · CVPR 2025</a></li>
-        <li>In continual test-time adaptation, I co-developed a method that mitigates the prediction bias arising during online adaptation by aligning target features with class prototypes. <a class="ref" href="#J2">J2 · IEEE Access 2025</a></li>
-      </ul>
-    </div>
+    <h3>Across Domains</h3>
+    <p>Are learned representations preserved when the data distribution changes? Models are trained on one distribution and deployed on others. I study which aspects of a representation carry over to unseen or changing domains, and how to help models generalize and adapt.</p>
   </article>
 
   <article class="setting">
-    <div class="eyebrow">Across Models</div>
-    <h3>Are learned representations preserved under model compression?</h3>
-    <div>
-      <p class="answer">Compression can alter model behavior in ways that standard metrics, such as perplexity, do not capture.</p>
-      <ul>
-        <li>I co-developed a quantization objective that aligns a quantized LLM with its safety-tuned counterpart, motivated by the finding that quantized LLMs with comparable perplexity can differ substantially in safety alignment. <a class="ref" href="#P2">P2 · arXiv 2025</a></li>
-        <li>I also co-developed layer-wise activation rotations with minimal inference overhead for LLM quantization, and a zero-shot quantization method for object detectors that uses generated images in place of the original training data. <a class="ref" href="#C7">C7 · ICML 2026</a> <a class="ref" href="#C8">C8 · ECCV 2026</a></li>
-      </ul>
-    </div>
+    <h3>Across Models</h3>
+    <p>Are learned representations preserved when a model is compressed or reused? Representations are routinely transferred between models through compression, distillation, or reuse. I study what is lost or distorted in this process, and how to preserve what the original model has learned.</p>
   </article>
 
   <article class="setting">
-    <div class="eyebrow">Across Languages</div>
-    <h3>Are learned representations shared across languages?</h3>
-    <div>
-      <p class="answer">Knowledge acquired in some languages is accessible in others, whereas its removal does not transfer consistently.</p>
-      <ul>
-        <li>I show that knowledge can be accessed in languages in which it was never presented, and that unlearning performed in some languages can leave the knowledge retrievable in others. <a class="ref" href="#P3">P3 · arXiv 2026</a> <a class="ref" href="#C5">C5 · ACL 2026</a></li>
-        <li>I show that English-only unlearning can cause a model to respond in a different language, which reference-based metrics misinterpret as successful forgetting. <a class="ref" href="#P1">P1 · arXiv 2025</a></li>
-      </ul>
-    </div>
+    <h3>Across Languages</h3>
+    <p>Are learned representations shared across languages? Multilingual models express the same knowledge in many languages. I study whether this knowledge is represented separately for each language or shared across them, and what this implies for transferring, editing, or removing it.</p>
   </article>
 
-  <div class="also">
-    <p><strong>Related work.</strong> I have also examined what learned representations encode: I contributed to identifying support vectors in deep classifiers <a class="ref" href="#C2">C2 · NeurIPS 2024</a>, and I analyzed the representation space of text-to-image models to explain why negated prompts can elicit the content they prohibit <a class="ref" href="#W2">W2 · CVPR Workshop 2024</a>.</p>
-    <p><strong>Interdisciplinary collaborations.</strong> I collaborate with researchers in psychology, healthcare, and advertising, applying large language models to mental-health monitoring from social media timelines <a class="ref" href="#W4">W4</a>, clinical observation extraction from nurse dictations <a class="ref" href="#W3">W3</a>, and the analysis of persuasion <a class="ref" href="#C4">C4</a> <a class="ref" href="#C6">C6</a>.</p>
-  </div>
+  <p class="closing">So far, I have explored these questions through problems such as domain generalization, model compression, and machine unlearning. I also work on AI safety, interpretability, and interdisciplinary applications in healthcare, psychology, and advertising.</p>
 </section>
 
 <section class="band" id="news">
@@ -333,14 +292,6 @@ function filter(key){
   document.querySelectorAll('.year-group').forEach(g=>g.hidden=!g.querySelector('.pub:not([hidden])'));
 }
 buttons.forEach(b=>b.addEventListener('click',()=>filter(b.dataset.filter)));
-
-// A paper chip in the Research section must always land on a visible entry.
-function reveal(){
-  const target=document.getElementById(location.hash.slice(1));
-  if(target&&target.classList.contains('pub')&&target.hidden){filter('all');target.scrollIntoView();}
-}
-addEventListener('hashchange',reveal);
-reveal();
 </script>
 </body>
 </html>

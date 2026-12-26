@@ -46,14 +46,18 @@ footer{padding-top:15px;border-top:1px solid var(--border);font-size:12px;text-a
 .hero p{margin:12px 0 0;color:var(--body)}
 .contacts{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .contacts a{padding:7px 16px;border-radius:20px;background:var(--blue);color:#fff;font-size:13px;font-weight:500}
-.hero .venues{margin-top:16px;font-size:13px;color:var(--muted)}
 
 /* Research */
 .intro{margin:0 0 22px;color:var(--body)}
 .setting{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 32px;padding:20px 0;border-top:1px solid var(--border)}
 .setting h3{font-size:21px;font-weight:600}
 .setting p{margin:0;color:var(--body)}
-.closing{margin:0;padding-top:20px;border-top:1px solid var(--border);color:var(--body)}
+.refs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.ref{display:inline-block;padding:3px 8px;border-radius:5px;background:var(--chip);color:var(--blue);font-size:11px;font-weight:600;line-height:1.3;white-space:nowrap}
+.ref:hover{background:var(--blue);color:#fff;text-decoration:none}
+.closing{padding-top:20px;border-top:1px solid var(--border);color:var(--body)}
+.closing p{margin:0 0 10px}
+.closing p:last-of-type{margin-bottom:0}
 
 /* News */
 .list{background:#fff;border:1px solid var(--border);border-radius:8px;overflow:hidden}
@@ -72,6 +76,7 @@ details.more .list{margin-top:10px}
 .filters button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
 .year{margin:28px 0 2px;padding-bottom:6px;border-bottom:2px solid var(--blue);font-size:20px}
 .pub{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;padding:14px 8px;border-bottom:1px solid var(--border);scroll-margin-top:70px}
+.pub:target{background:#fbf7ea;box-shadow:inset 3px 0 0 var(--gold)}
 .where{font-size:13px;font-weight:700;line-height:1.3;color:var(--blue)}
 .where.minor{font-weight:500;color:var(--muted)}
 .pub-id{display:block;margin-top:3px;font-size:11px;font-weight:500;color:var(--muted)}
@@ -129,30 +134,41 @@ details.more .list{margin-top:10px}
   <div class="pitch">
     <p>I study how learned representations behave across domains, models, and languages. Representations learned in one setting are routinely applied in another: data distributions shift, models are compressed, and a single model serves many languages. I examine which aspects of a representation are preserved, which are lost, and which persist despite attempts to remove them, and I develop methods and evaluation metrics to transfer, preserve, or remove learned knowledge reliably.</p>
     <div class="contacts"><a href="mailto:kyomin98@snu.ac.kr">Email</a><a href="https://scholar.google.com/citations?user=k4TQ414AAAAJ&amp;hl=en">Google Scholar</a><a href="https://github.com/KyominHwang/">GitHub</a></div>
-    <p class="venues">Selected venues: CVPR, NeurIPS, ICML, ECCV, ACL</p>
   </div>
 </header>
 
 <section id="research">
-  <h2>Research</h2>
+  <h2>Research Interest</h2>
   <p class="intro">I hypothesize that the extent to which a representation is shared across settings determines whether learned knowledge is transferred, lost, or retained despite attempted removal. I examine this hypothesis in three settings.</p>
 
   <article class="setting">
     <h3>Across Domains</h3>
-    <p>Are learned representations preserved when the data distribution changes? Models are trained on one distribution and deployed on others. I study which aspects of a representation carry over to unseen or changing domains, and how to help models generalize and adapt.</p>
+    <div>
+      <p>Are learned representations preserved when the data distribution changes? Models are trained on one distribution and deployed on others. I study which aspects of a representation carry over to unseen or changing domains, and how to help models generalize and adapt.</p>
+      <div class="refs"><a class="ref" href="#J2">J2 · IEEE Access 2025</a><a class="ref" href="#C3">C3 · CVPR 2025</a></div>
+    </div>
   </article>
 
   <article class="setting">
     <h3>Across Models</h3>
-    <p>Are learned representations preserved when a model is compressed or reused? Representations are routinely transferred between models through compression, distillation, or reuse. I study what is lost or distorted in this process, and how to preserve what the original model has learned.</p>
+    <div>
+      <p>Are learned representations preserved when a model is compressed or reused? Representations are routinely transferred between models through compression, distillation, or reuse. I study what is lost or distorted in this process, and how to preserve what the original model has learned.</p>
+      <div class="refs"><a class="ref" href="#C8">C8 · ECCV 2026</a><a class="ref" href="#C7">C7 · ICML 2026</a><a class="ref" href="#P2">P2 · arXiv 2025</a></div>
+    </div>
   </article>
 
   <article class="setting">
     <h3>Across Languages</h3>
-    <p>Are learned representations shared across languages? Multilingual models express the same knowledge in many languages. I study whether this knowledge is represented separately for each language or shared across them, and what this implies for transferring, editing, or removing it.</p>
+    <div>
+      <p>Are learned representations shared across languages? Multilingual models express the same knowledge in many languages. I study whether this knowledge is represented separately for each language or shared across them, and what this implies for transferring, editing, or removing it.</p>
+      <div class="refs"><a class="ref" href="#P3">P3 · arXiv 2026</a><a class="ref" href="#C5">C5 · ACL 2026</a><a class="ref" href="#P1">P1 · arXiv 2025</a></div>
+    </div>
   </article>
 
-  <p class="closing">So far, I have explored these questions through problems such as domain generalization, model compression, and machine unlearning. I also work on AI safety, interpretability, and interdisciplinary applications in healthcare, psychology, and advertising.</p>
+  <div class="closing">
+    <p>I also work on interdisciplinary applications in healthcare, psychology, and advertising.</p>
+    <div class="refs"><a class="ref" href="#W4">W4 · ACL Workshop 2026</a><a class="ref" href="#C6">C6 · ICORIA 2026</a><a class="ref" href="#W3">W3 · LREC Workshop 2026</a><a class="ref" href="#C4">C4 · ICA 2026</a></div>
+  </div>
 </section>
 
 <section class="band" id="news">
@@ -292,6 +308,14 @@ function filter(key){
   document.querySelectorAll('.year-group').forEach(g=>g.hidden=!g.querySelector('.pub:not([hidden])'));
 }
 buttons.forEach(b=>b.addEventListener('click',()=>filter(b.dataset.filter)));
+
+// A paper block in the Research section must always land on a visible entry.
+function reveal(){
+  const target=document.getElementById(location.hash.slice(1));
+  if(target&&target.classList.contains('pub')&&target.hidden){filter('all');target.scrollIntoView();}
+}
+addEventListener('hashchange',reveal);
+reveal();
 </script>
 </body>
 </html>
